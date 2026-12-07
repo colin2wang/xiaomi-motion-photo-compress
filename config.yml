@@ -1,0 +1,20 @@
+# 小米动态照片压缩配置（所有参数都在此文件，无需命令行参数）
+# 用法: uv run python src/main.py  或  uv run .\src\main.py
+
+# 输入目录（相对路径基于运行目录）
+input_dir: images
+
+# JPEG 重编码质量（1-100；留空则不重编码，只压内嵌视频——最稳）
+jpeg_quality:
+
+# 视频缩放目标高度（像素；不会超过视频原高度）
+video_height: 720
+
+# 视频编码质量 CRF（常用 18-32；越小越清晰、体积越大）
+video_crf: 26
+
+# 输出文件名后缀（输出写在输入文件旁：原名+后缀+原扩展名）
+output_suffix: _compressed
+
+# 输入目录中参与处理的文件匹配模式
+input_pattern: "*.jpg"

@@ -1,0 +1,15 @@
+# Python 依赖与字节码
+.venv/
+__pycache__/
+
+# AI 编码器本地状态
+.atomcode/
+
+# 提交信息草稿
+COMMIT.md
+
+# IDEs
+.idea/
+
+# Input & output
+images/

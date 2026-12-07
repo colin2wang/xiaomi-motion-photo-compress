@@ -1,0 +1,24 @@
+[project]
+name = "xiaomi-motion-photo-compress"
+version = "0.1.0"
+description = "Batch-compress Xiaomi motion photos (JPEG + embedded video) while keeping them valid motion photos."
+readme = "README.md"
+authors = [
+    { name = "Wang, Bing", email = "wangbingatwok@outlook.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "pillow>=13.0.0",
+    "pyyaml>=6.0.4",
+]
+
+[project.scripts]
+xiaomi-motion-photo-compress = "xiaomi_motion_photo_compress:main"
+
+[[tool.uv.index]]
+url = "https://pypi.tuna.tsinghua.edu.cn/simple"
+default = true
+
+[build-system]
+requires = ["uv_build>=0.13.12,<0.14.0"]
+build-backend = "uv_build"
